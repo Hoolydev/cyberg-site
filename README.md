@@ -1,53 +1,64 @@
-# Welcome to your Lovable project
+# Automation Website
 
-## Project info
+Um site moderno de automação desenvolvido com React, TypeScript e Tailwind CSS.
 
-**URL**: https://lovable.dev/projects/35d72d2e-6e25-40e5-9b0c-c0d1a7c1b727
+## Características
 
-## How can I edit this code?
+- ✨ Design moderno e responsivo
+- 📱 Interface otimizada para mobile
+- 🎨 Componentes UI personalizados
+- 📧 Formulário de contato com webhook
+- 🔧 Validação de formulários
+- 📞 Campo de telefone com formatação automática
+- 🚀 Performance otimizada
 
-There are several ways of editing your application.
+## Tecnologias Utilizadas
 
-**Use Lovable**
+- **React 18** - Biblioteca para interfaces de usuário
+- **TypeScript** - Superset tipado do JavaScript
+- **Tailwind CSS** - Framework CSS utilitário
+- **Vite** - Build tool moderna
+- **Lucide React** - Ícones
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/35d72d2e-6e25-40e5-9b0c-c0d1a7c1b727) and start prompting.
+## Instalação
 
-Changes made via Lovable will be committed automatically to this repo.
+1. Clone o repositório:
+```bash
+git clone <url-do-repositorio>
+cd p-378421-main
+```
 
-**Use your preferred IDE**
+2. Instale as dependências:
+```bash
+npm install
+```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+3. Execute o projeto em modo de desenvolvimento:
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+4. Abra [http://localhost:8080](http://localhost:8080) no seu navegador.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Scripts Disponíveis
 
-**Use GitHub Codespaces**
+- `npm run dev` - Executa o projeto em modo de desenvolvimento
+- `npm run build` - Gera a build de produção
+- `npm run preview` - Visualiza a build de produção
+- `npm run lint` - Executa o linter
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
+## Funcionalidades
+
+### Formulário de Contato
+- Validação em tempo real
+- Campo de telefone com formatação automática (+55)
+- Integração com webhook para envio de dados
+- Campos obrigatórios: nome, email, telefone, cargo, empresa e mensagem
+
+### Design Responsivo
+- Layout adaptável para diferentes tamanhos de tela
+- Componentes otimizados para mobile
+- Animações suaves e transições
 - Edit files directly within the Codespace and commit and push your changes once you're done.
 
 ## What technologies are used for this project?
